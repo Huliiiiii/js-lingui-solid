@@ -63,7 +63,7 @@
     "ora": "^5.1.0",
     "prettier": "2.8.3",
     "rimraf": "^3.0.2",
-    "semver": "^7.3.2",
+    "semver": "^7.8.6",
     "size-limit": "^11.1.6",
     "strip-ansi": "^6.0.1",
     "swc-node": "^1.0.0",
